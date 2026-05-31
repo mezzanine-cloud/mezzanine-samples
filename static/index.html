@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Mezzanine sample — static</title>
+  <style>
+    body { font: 14px/1.5 system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1rem; color: #222; }
+    .v { font-family: ui-monospace, monospace; background: #f3f3f3; padding: 0.15rem 0.4rem; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Static sample</h1>
+  <p>If you can see this, the <code>static</code> deploy workflow worked end-to-end:
+     git pull → flatten → nginx reload → healthcheck.</p>
+  <p>Version: <span class="v" id="v">v1</span></p>
+  <p><a href="/health.html">/health.html</a> should return 200.</p>
+  <script>
+    // Bump this string and redeploy to confirm deploys actually replace files.
+    document.getElementById('v').textContent = 'v1';
+  </script>
+</body>
+</html>

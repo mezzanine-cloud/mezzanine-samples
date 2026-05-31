@@ -1,0 +1,9 @@
+/*
+Theme Name: Mezzanine Demo
+Theme URI: https://github.com/mezzanine/samples
+Author: Mezzanine
+Description: Minimal theme for testing the `wordpress` deploy workflow template. Bump the version banner in functions.php and redeploy to confirm refresh.
+Version: 1.0
+*/
+body { font: 14px/1.5 system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1rem; color: #222; }
+code { background: #f3f3f3; padding: 0.15rem 0.4rem; border-radius: 4px; }

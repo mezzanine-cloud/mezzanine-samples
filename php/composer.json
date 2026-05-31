@@ -1,0 +1,8 @@
+{
+  "name": "mezzanine/sample-php",
+  "description": "Minimal PHP sample for testing the `php` deploy workflow template.",
+  "type": "project",
+  "require": {
+    "php": ">=8.0"
+  }
+}
